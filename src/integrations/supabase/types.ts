@@ -24,6 +24,7 @@ export type Database = {
           total_coins: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avatar_emoji?: string
           courses_completed?: number
@@ -46,25 +47,26 @@ export type Database = {
       }
       user_challenge_data: {
         Row: {
-          completed: Json
-          goals: Json
-          history: Json
+          completed: NonNullable<Json>
+          goals: NonNullable<Json>
+          history: NonNullable<Json>
           last_day: string | null
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
-          completed?: Json
-          goals?: Json
-          history?: Json
+          completed?: NonNullable<Json>
+          goals?: NonNullable<Json>
+          history?: NonNullable<Json>
           last_day?: string | null
           updated_at?: string
           user_id: string
         }
         Update: {
-          completed?: Json
-          goals?: Json
-          history?: Json
+          completed?: NonNullable<Json>
+          goals?: NonNullable<Json>
+          history?: NonNullable<Json>
           last_day?: string | null
           updated_at?: string
           user_id?: string
@@ -86,7 +88,10 @@ export type Database = {
           total_coins: number
         }[]
       }
-      increment_courses_completed: { Args: never; Returns: number }
+      increment_courses_completed: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
       spend_coins: { Args: { cost: number }; Returns: number }
     }
     Enums: {
