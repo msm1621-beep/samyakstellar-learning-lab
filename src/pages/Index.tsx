@@ -13,6 +13,7 @@ import PerkBadgeRow from '@/components/PerkBadgeRow';
 import Footer from '@/components/Footer';
 import FeatureHub, { type FeatureAction, type FeatureKey } from '@/components/FeatureHub';
 import FeatureOverlay from '@/components/FeatureOverlay';
+import StaminacOlympiad from '@/components/StaminacOlympiad';
 
 const CosmoAssistant = lazy(() => import('@/components/CosmoAssistant'));
 const AlienDoom = lazy(() => import('@/components/AlienDoom'));
@@ -49,6 +50,7 @@ const Index = () => {
 
       <main className="relative z-10">
         <HeroSection />
+        <StaminacOlympiad />
         <AnimatedSection>
           <FeatureHub onSelect={handleSelect} />
         </AnimatedSection>
