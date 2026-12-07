@@ -12,3 +12,4 @@
 - [ ] Add the supplied galaxy catalog with distance-based visibility, morphology-shaped galaxies, and searchable galaxy types in the 3D explorer
 - [ ] Replace the Solar System Earth view with an immersive 3D Night Sky Observatory, including a natural starfield, Milky Way, constellations, searchable nebulae and galaxies, scientific details, and camera controls
 - [x] Add the Staminac Olympiad homepage banner, two-level/two-round information, registration form, supplied question papers, certificate, and preparation book
+- [ ] Gate all Olympiad resources behind registration; add in-site papers, instant AI marking, and >90% Round 2 qualification
